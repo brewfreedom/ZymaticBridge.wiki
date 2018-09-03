@@ -14,7 +14,7 @@ To address this you will need to redirect picobrew.com (not www just picobrew.co
 Port 80 must be available on the machine running ZymaticBridge. If you are a developer by trade and have IIS on your windows machine this will be a pain point to unwind. There is no way around this without firmware changes or some type of proxy mechanism which will depend on your setup. 
 
 ## Running
-Current build release is here https://github.com/brewfreedom/ZymaticBridge/blob/master/ZymaticBridge%20Release%200.0.2.zip
+Current build release is here https://github.com/brewfreedom/ZymaticBridge/raw/master/ZymaticBridge%200.0.2.zip
 
 ### Pre-requisites 
 1.Install .net core 2.1 runtime https://www.microsoft.com/net/download/dotnet-core/2.1
