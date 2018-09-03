@@ -12,3 +12,33 @@ Picobrew hardcoded the host name into the Zymatic with no way outside of the fir
 To address this you will need to redirect picobrew.com (not www just picobrew.com) to the IP address on your local network that is going to run the ZymaticBridge software. This is going to be different depending on your setup but let us all be thankful they did not have the wherewithal to implement SSL and certificate updates. Then this project would not be feasible without firmware changes.
 
 Port 80 must be available on the machine running ZymaticBridge. If you are a developer by trade and have IIS on your windows machine this will be a pain point to unwind. There is no way around this without firmware changes or some type of proxy mechanism which will depend on your setup. 
+
+## Running
+Current build release is here https://github.com/brewfreedom/ZymaticBridge/blob/master/ZymaticBridge%20Release%200.0.2.zip
+
+### Pre-requisites 
+1.Install .net core 2.1 runtime https://www.microsoft.com/net/download/dotnet-core/2.1
+2.Unzip the ZymaticBridge release
+3.Update applicationsettings.json
+  Change urls to your ip address
+  Change RecipesFolder for where you want ZymaticBridge to load your recipe files
+{
+  "urls": "http://192.168.1.192:80",
+  "RecipesFolder": "C:\\PicoBrew\\ZymaticBridge\\Recipes\\",
+  "Logging": {
+    "IncludeScopes": false,
+    "Debug": {
+      "LogLevel": {
+        "Default": "Warning"
+      }
+    },
+    "Console": {
+      "LogLevel": {
+        "Default": "Warning"
+      }
+    }
+  }
+}
+
+4. from a command prompt type dotnet ZymaticBridge.dll
+5. Brew
