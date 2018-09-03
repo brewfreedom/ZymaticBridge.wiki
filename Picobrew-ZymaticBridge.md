@@ -1,5 +1,0 @@
-This project builds on work from hotzenklotz's original python based picobrew-server https://github.com/hotzenklotz/picobrew-server/wiki/PicoBrew-API. The goal of the Zymatic bridge is to provide a local desktop run multi platform implementation of the Zymatic's brew API. Secondary goals are to improve on the overall feature-set of the brew api and deliver a few of the things that Pico-brew refuses to implement since they abandoned the Zymatic and its owners years ago.
-
-ZymaticBridge is written in C# using .net core 2.1. In its current implementation it is a simple command line application that hosts a webapi that supports loading Beer xml files exported from the Picobrew.com recipe editor. Beersmith should work as well. I have not dived too deep into how the two platforms implement beer xml. Your mileage may vary.
-
-You should be able to build the ZymaticBridge using any version of visual studio including community and mac editions as long as it supports .net core 2.1. You can probably get buy with the base SDK and just build from the command line. I'm lazy and have been drinking my beer so I'm using an IDE.
